@@ -139,49 +139,6 @@ button, input, select {
   line-height: 1;
 }
 
-.brand-star {
-  width: 0.48em;
-  height: 0.48em;
-  margin-left: 0.06em;
-  fill: var(--llima);
-  flex-shrink: 0;
-  transform: translateY(-0.02em);
-}
-
-.site-header:not(.is-scrolled):not(.is-menu-open) .brand-star,
-.hero-wordmark .brand-star,
-.col-net .brand-star,
-.waitlist-kicker .meta-star {
-  fill: var(--llima-bright);
-}
-
-.brand-star-hero {
-  width: 0.3em;
-  height: 0.3em;
-  margin-left: 0.05em;
-  transform: translateY(-0.04em);
-}
-
-.brand-star-label {
-  width: 0.44em;
-  height: 0.44em;
-}
-
-.brand-star-table {
-  width: 0.55em;
-  height: 0.55em;
-  margin-left: 0.08em;
-  display: inline-block;
-  vertical-align: baseline;
-}
-
-.meta-star {
-  width: 0.95em;
-  height: 0.95em;
-  fill: var(--llima-bright);
-  flex-shrink: 0;
-}
-
 .site-nav {
   display: flex;
   align-items: center;
