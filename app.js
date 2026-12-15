@@ -6,24 +6,19 @@
 (function () {
   'use strict';
 
-  // Optional: paste your Formspree / Basin endpoint here to receive live email submissions on GitHub Pages.
-  const FORM_ENDPOINT = '';
-
   const translations = {
     ca: {
       nav_phil: 'Filosofia',
       nav_formula: 'Fórmula',
       nav_compare: 'Comparativa',
       nav_story: 'Història',
-      nav_lot: 'Lot 01',
-      nav_cta: 'Reservar Lot 01',
 
-      hero_meta: 'SANTA COLOMA DE QUERALT, CATALUNYA · VENDA DIRECTA · LOT 01 / 50 KG',
+      hero_meta: 'SANTA COLOMA DE QUERALT, CATALUNYA',
       hero_tagline: 'Energia sostenible.',
       hero_lead:
-        "Gel energètic minimalista distribuït directament en ampolles reutilitzables d'1 litre. Quatre ingredients reals —aigua, sucre, suc de llima i sal—, zero sobres d'un sol ús i un preu radicalment honest.",
-      hero_cta_primary: 'Reservar Lot 01 — 15 €',
-      hero_cta_secondary: 'Veure la fórmula',
+        "Gel energètic minimalista distribuït directament en ampolles reutilitzables d'1 litre. Quatre ingredients reals —aigua, sucre, suc de llima i sal—, zero sobres d'un sol ús i un preu honest.",
+      hero_cta_primary: 'Veure la fórmula',
+      hero_cta_secondary: 'La nostra història',
       hero_spec_1: '4 INGREDIENTS',
       hero_spec_2: '1.000 ML / ~20 DOSIS',
       hero_spec_3: '~0,75 € PER DOSI',
@@ -120,52 +115,6 @@
       sec4_p2:
         "Van començar a provar receptes a la cuina de casa. Quatre ingredients. Una ampolla reutilitzable. Un flascó tou al mallot. El resultat va ser immediat: millor digestió a la quarta hora, cap residu a la motxilla i un cost molt inferior al de qualsevol gel comercial.",
 
-      sec5_label: 'PLA DE LLANÇAMENT · PRIMER LOT DE 50 KG',
-      sec5_title: 'Lot 01: 40 ampolles numerades a mà.',
-      sec5_lead:
-        "Comencem en petit, amb rigor i sense presses. Un primer lot estrictament limitat de 50 kg elaborat en obrador autoritzat, envasat íntegrament en ampolles reutilitzables d'1 litre numerades de la 01/40 a la 40/40.",
-
-      lot_b1: 'VOLUM DEL LOT',
-      lot_b2: 'PREU DIRECTE (IVA INCLÒS)',
-      lot_b3: 'COST PER DOSI',
-      lot_b4: 'ENVIAMENT',
-      lot_b4_v: '24–48 H · CAIXA SENSE PLÀSTIC',
-
-      ph1_tag: 'FASE 01',
-      ph1_time: 'SETMANES 1–2',
-      ph1_t: 'Producció i numeració',
-      ph1_d:
-        "Elaboració dels 50 kg en obrador autoritzat, envasat en ~40 ampolles d'1 L numerades a mà (01/40 a 40/40), validació d'etiquetatge sanitari i caixes de cartró sense plàstic.",
-      ph2_tag: 'FASE 02',
-      ph2_time: 'SETMANA 3',
-      ph2_t: 'Comunitat propera',
-      ph2_d:
-        'Lliurament de 8–10 ampolles a ciclistes, corredors de muntanya i grups esportius de Santa Coloma de Queralt, la Conca de Barberà i Catalunya a canvi de retorn honest.',
-      ph3_tag: 'FASE 03',
-      ph3_time: 'SETMANES 4–6',
-      ph3_t: 'Venda directa',
-      ph3_d:
-        "Assignació directa de les ~30 ampolles restants amb enviament en 24–48 h i obertura de llista d'espera per al Lot 02 (200 kg).",
-
-      res_kicker: 'OMPLE. SURT. REPETEIX.',
-      res_title: 'Reserva una ampolla del Lot 01.',
-      res_desc:
-        "Deixa el teu correu per rebre avís directe quan s'obri l'assignació de les 30 ampolles de venda pública del Lot 01 o per sumar-te a la llista del Lot 02. Sense correu brossa ni promeses exagerades.",
-      ritual_1: '01 · OMPLE EL FLASCÓ TOU',
-      ritual_2: '02 · SURT A LA CARRETERA',
-      ritual_3: "03 · REUTILITZA L'ENVÀS",
-
-      form_name_l: 'NOM',
-      form_email_l: 'CORREU ELECTRÒNIC',
-      form_format_l: 'FORMAT PREFERIT',
-      form_opt1: "Ampolla reutilitzable d'1 L — 15,00 €",
-      form_opt2: "Paquet d'inici (Ampolla 1 L + Flascó tou 250 ml)",
-      form_opt3: 'Enviament periòdic (clients recurrents)',
-      form_submit: 'Sol·licitar accés al Lot 01',
-      form_note: 'SENSE COMPROMÍS DE COMPRA · PAGAMENT NOMÉS EN CONFIRMAR DISPONIBILITAT',
-      form_err: 'Introdueix un nom i una adreça de correu vàlida.',
-      form_ok: 'SOL·LICITUD REGISTRADA PER AL LOT 01. T’ESCRIUREM QUAN S’OBRI L’ASSIGNACIÓ.',
-
       footer_copy: '© 2026 net. · Els Joseps · Santa Coloma de Queralt',
       footer_video_credit: 'Vídeo rural:'
     },
@@ -175,15 +124,13 @@
       nav_formula: 'Formula',
       nav_compare: 'Comparison',
       nav_story: 'Story',
-      nav_lot: 'Batch 01',
-      nav_cta: 'Reserve Batch 01',
 
-      hero_meta: 'SANTA COLOMA DE QUERALT, CATALONIA · DIRECT TO ATHLETE · BATCH 01 / 50 KG',
+      hero_meta: 'SANTA COLOMA DE QUERALT, CATALONIA',
       hero_tagline: 'Sustainable energy.',
       hero_lead:
-        'Minimalist endurance gel shipped directly in reusable 1-liter bottles. Four real ingredients —water, sugar, lime juice, and salt—, zero single-use sachets, and a radically honest price.',
-      hero_cta_primary: 'Reserve Batch 01 — €15',
-      hero_cta_secondary: 'Read the formula',
+        'Minimalist endurance gel shipped directly in reusable 1-liter bottles. Four real ingredients —water, sugar, lime juice, and salt—, zero single-use sachets, and an honest price.',
+      hero_cta_primary: 'Read the formula',
+      hero_cta_secondary: 'Our story',
       hero_spec_1: '4 INGREDIENTS',
       hero_spec_2: '1,000 ML / ~20 DOSES',
       hero_spec_3: '~€0.75 PER DOSE',
@@ -279,52 +226,6 @@
         '«Why are we paying three euros for a single-use sachet full of additives when our body only needs carbohydrates, water, a touch of acidity, and salt?»',
       sec4_p2:
         'They started testing recipes at home. Four ingredients. One reusable bottle. One soft flask in the jersey pocket. The difference was immediate: calmer digestion in hour four, zero wrappers in the pack, and a fraction of the cost of any commercial gel.',
-
-      sec5_label: 'LAUNCH PLAN · FIRST BATCH OF 50 KG',
-      sec5_title: 'Batch 01: 40 hand-numbered bottles.',
-      sec5_lead:
-        'We are starting small, carefully, and without rush. A strictly limited first run of 50 kg produced in an authorized food kitchen and filled entirely into reusable 1-liter bottles numbered 01/40 through 40/40.',
-
-      lot_b1: 'BATCH VOLUME',
-      lot_b2: 'DIRECT PRICE (VAT INCL.)',
-      lot_b3: 'COST PER DOSE',
-      lot_b4: 'SHIPPING',
-      lot_b4_v: '24–48 H · PLASTIC-FREE BOX',
-
-      ph1_tag: 'PHASE 01',
-      ph1_time: 'WEEKS 1–2',
-      ph1_t: 'Production & numbering',
-      ph1_d:
-        '50 kg crafted in an authorized kitchen, bottled into ~40 hand-numbered 1 L vessels (01/40 to 40/40), food-label compliance validation, and plastic-free cardboard mailers.',
-      ph2_tag: 'PHASE 02',
-      ph2_time: 'WEEK 3',
-      ph2_t: 'Local community',
-      ph2_d:
-        '8–10 bottles handed to cyclists, trail runners, and riding groups across Santa Coloma de Queralt, la Conca de Barberà, and Catalonia in exchange for candid feedback.',
-      ph3_tag: 'PHASE 03',
-      ph3_time: 'WEEKS 4–6',
-      ph3_t: 'Direct release',
-      ph3_d:
-        'Direct allocation of the remaining ~30 bottles shipped in 24–48 h, alongside the waitlist for Batch 02 (200 kg).',
-
-      res_kicker: 'FILL. RIDE. REPEAT.',
-      res_title: 'Reserve a bottle from Batch 01.',
-      res_desc:
-        'Leave your email to receive a direct note when public allocation of the 30 Batch 01 bottles opens, or to join the Batch 02 list. No spam and no exaggerated promises.',
-      ritual_1: '01 · FILL YOUR SOFT FLASK',
-      ritual_2: '02 · HEAD FOR THE ROAD',
-      ritual_3: '03 · REUSE THE BOTTLE',
-
-      form_name_l: 'NAME',
-      form_email_l: 'EMAIL ADDRESS',
-      form_format_l: 'PREFERRED FORMAT',
-      form_opt1: 'Reusable 1 L bottle — €15.00',
-      form_opt2: 'Starter pack (1 L bottle + 250 ml soft flask)',
-      form_opt3: 'Recurring delivery (repeat riders)',
-      form_submit: 'Request Batch 01 access',
-      form_note: 'NO COMMITMENT · PAYMENT ONLY WHEN AVAILABILITY IS CONFIRMED',
-      form_err: 'Please enter a valid name and email address.',
-      form_ok: 'REQUEST RECORDED FOR BATCH 01. WE WILL WRITE WHEN ALLOCATION OPENS.',
 
       footer_copy: '© 2026 net. · Els Joseps · Santa Coloma de Queralt',
       footer_video_credit: 'Rural cycling footage:'
@@ -491,48 +392,4 @@
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
-
-  /* ------------------------------------------------------------------------
-     6. Lot 01 Reservation Form (Static-safe + Optional Formspree Hook)
-     ------------------------------------------------------------------------ */
-  const form = document.getElementById('reserve-form');
-  const feedback = document.getElementById('form-feedback');
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const name = form.elements.name.value.trim();
-    const email = form.elements.email.value.trim();
-    const format = form.elements.format.value;
-
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-    if (!name || !emailOk) {
-      feedback.textContent = translations[currentLang].form_err;
-      feedback.classList.remove('is-success');
-      feedback.classList.add('is-error');
-      return;
-    }
-
-    if (FORM_ENDPOINT) {
-      try {
-        await fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ name, email, format, batch: 'Lot 01', lang: currentLang })
-        });
-      } catch (_) {
-        // Fallback silently to local confirmation
-      }
-    }
-
-    try {
-      const existing = JSON.parse(localStorage.getItem('net_lot01_requests') || '[]');
-      existing.push({ name, email, format, timestamp: new Date().toISOString() });
-      localStorage.setItem('net_lot01_requests', JSON.stringify(existing));
-    } catch (_) {}
-
-    feedback.textContent = translations[currentLang].form_ok;
-    feedback.classList.remove('is-error');
-    feedback.classList.add('is-success');
-    form.reset();
-  });
 })();
