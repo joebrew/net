@@ -1,10 +1,10 @@
 /* ==========================================================================
-   net. — Brand Identity & Editorial Design System
+   net. | Brand Identity & Design System
    Palette from net.pdf (Section 07):
      Tinta     #1A1B18  (Brand mark, primary ink, fine rules)
      Xiprer    #233329  (Primary brand green: bottle, deep panels)
      Calcària  #F5F2EB  (Base editorial surface, matte labels)
-     Llima     #6D822B  (Restrained accent: the dot in net., lot markers)
+     Llima     #6D822B  (Restrained accent: the dot in net., markers)
      Pedra     #64635C  (Auxiliary neutral: captions, secondary metadata)
    ========================================================================== */
 
@@ -357,7 +357,7 @@ button, input, select {
    ========================================================================== */
 .hero {
   position: relative;
-  min-height: max(100svh, 640px);
+  min-height: clamp(640px, 100svh, 960px);
   display: flex;
   color: var(--calcaria);
   background: var(--xiprer-deep);
@@ -394,7 +394,7 @@ button, input, select {
   justify-content: space-between;
   padding-top: 6.25rem;
   padding-bottom: 2.25rem;
-  min-height: max(100svh, 640px);
+  min-height: clamp(640px, 100svh, 960px);
 }
 
 .hero-top-meta {
@@ -739,112 +739,214 @@ button, input, select {
 }
 
 /* ==========================================================================
-   03 · Comparison Board & Ride Calculator
+   03 · Them vs. Us (Photo Comparison, Cost per Gel Table & Calculator)
    ========================================================================== */
 .compare-intro {
   max-width: 44rem;
-  margin-bottom: 2.75rem;
+  margin-bottom: 2.5rem;
 }
 
-.compare-board {
+/* Visual Photo Comparison */
+.visual-vs-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.vs-card {
+  margin: 0;
   border: 1px solid var(--tinta);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
 }
 
-.compare-col {
-  padding: clamp(2rem, 4vw, 3.25rem);
-}
-
-.compare-others {
+.vs-card-them {
   background: var(--calcaria-soft);
   color: var(--tinta);
 }
 
-.compare-net {
+.vs-card-us {
   background: var(--xiprer);
   color: var(--calcaria);
 }
 
-.compare-head {
+.vs-photo-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: var(--tinta);
+}
+
+.vs-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.vs-card-us .vs-photo-wrap img {
+  object-position: center 62%;
+}
+
+.vs-pill {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.68rem;
+  border-radius: var(--radius-sm);
+}
+
+.vs-pill-them {
+  background: rgba(245, 242, 235, 0.92);
+  color: var(--tinta);
+  border: 1px solid var(--rule-strong);
+}
+
+.vs-pill-us {
+  background: rgba(35, 51, 41, 0.92);
+  color: var(--calcaria);
+  border: 1px solid rgba(138, 163, 58, 0.65);
+}
+
+.vs-caption {
+  padding: 1.5rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.vs-caption-row {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  padding-bottom: 1.25rem;
-  margin-bottom: 1.5rem;
-  border-bottom: 1px solid var(--rule-strong);
+  gap: 1rem;
 }
 
-.compare-net .compare-head {
-  border-bottom-color: var(--rule-light);
+.vs-caption-row strong {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
-.compare-heading {
-  font-size: 1.7rem;
-  font-weight: 700;
-  letter-spacing: -0.035em;
+.vs-price-them {
+  color: var(--pedra);
+  font-weight: 500;
 }
 
-.compare-others .compare-heading {
+.vs-price-us {
+  color: var(--llima-bright);
+  font-weight: 500;
+}
+
+.vs-caption p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
   color: var(--pedra);
 }
 
-.compare-net .compare-heading .dot {
-  color: var(--llima-bright);
+.vs-card-us .vs-caption p {
+  color: rgba(245, 242, 235, 0.8);
 }
 
-.compare-tag {
-  font-size: 0.68rem;
-  opacity: 0.65;
+/* Detailed Cost per Gel Table */
+.cost-breakdown {
+  margin-top: 2rem;
+  background: var(--calcaria-pure);
+  border: 1px solid var(--tinta);
 }
 
-.compare-list {
-  list-style: none;
+.cost-breakdown-head {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--rule-strong);
+  flex-wrap: wrap;
+}
+
+.cost-kicker {
+  display: block;
+  color: var(--llima);
+  margin-bottom: 0.5rem;
+}
+
+.cost-title {
   margin: 0;
-  padding: 0;
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
-.compare-list li {
-  display: grid;
-  grid-template-columns: 1.6rem 1fr;
-  gap: 1.1rem;
-  align-items: start;
-  padding: 1.15rem 0;
+.cost-hero-stat {
+  text-align: right;
+}
+
+.cost-big {
+  display: block;
+  font-size: clamp(2.1rem, 3.8vw, 2.85rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--xiprer);
+}
+
+.cost-big-label {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.68rem;
+  color: var(--pedra);
+}
+
+.cost-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.94rem;
+}
+
+.cost-table th,
+.cost-table td {
+  padding: 1rem 1.5rem;
   border-bottom: 1px solid var(--rule);
 }
 
-.compare-net .compare-list li {
-  border-bottom-color: var(--rule-light);
+.cost-table thead th {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--pedra);
+  background: var(--calcaria);
 }
 
-.compare-list li:last-child {
+.cost-table tbody tr:last-child td {
   border-bottom: 0;
-  padding-bottom: 0;
 }
 
-.compare-icon {
-  width: 1.45rem;
-  height: 1.45rem;
-  margin-top: 0.1rem;
+.cost-table td:nth-child(2) {
   color: var(--pedra);
 }
 
-.compare-net .compare-icon {
-  color: var(--llima-bright);
+.cost-table th.col-net {
+  background: var(--xiprer);
+  color: var(--calcaria);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: -0.03em;
 }
 
-.compare-list strong {
-  display: block;
-  font-size: 1.02rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
-
-.compare-list span {
-  display: block;
-  margin-top: 0.2rem;
-  font-size: 0.88rem;
-  opacity: 0.74;
+.cost-table td.col-net {
+  background: rgba(35, 51, 41, 0.06);
+  color: var(--xiprer);
 }
 
 /* Interactive Annual Calculator */
@@ -1015,17 +1117,12 @@ input[type='range']::-moz-range-thumb {
 .story-text-col p {
   margin: 0;
   font-size: 1.02rem;
-  line-height: 1.78;
+  line-height: 1.75;
   color: var(--tinta);
 }
 
-.story-pull {
-  margin: 2rem 0;
-  padding: 1.25rem 0 1.25rem 1.5rem;
-  border-left: 2px solid var(--xiprer);
-  font-size: clamp(1.25rem, 2vw, 1.55rem);
-  line-height: 1.4;
-  color: var(--xiprer);
+.story-text-col .story-p2 {
+  margin-top: 1.15rem;
 }
 
 /* ==========================================================================
@@ -1163,9 +1260,16 @@ input[type='range']::-moz-range-thumb {
     display: flex;
   }
   .manifesto-grid,
-  .compare-board,
+  .visual-vs-grid,
   .story-grid {
     grid-template-columns: 1fr;
+  }
+  .cost-hero-stat {
+    text-align: left;
+  }
+  .cost-table th,
+  .cost-table td {
+    padding: 0.85rem 1rem;
   }
   .calc-metrics {
     grid-template-columns: 1fr;
