@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>net. — Energia sostenible.</title>
+  <meta name="description" content="Gel energètic minimalista nascut a Santa Coloma de Queralt i distribuït directament en ampolles reutilitzables d'1 litre. Quatre ingredients reals. Zero sobres d'un sol ús." />
+  <meta property="og:title" content="net. — Energia sostenible." />
+  <meta property="og:description" content="Aigua, sucre, suc de llima i sal. Ampolla reutilitzable d'1 L. Zero sobres d'un sol ús. Santa Coloma de Queralt, Catalunya." />
+  <meta property="og:image" content="assets/img/net-product.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Editorial & Technical Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inici" class="brand-mark" aria-label="net. inici">
+        net<span class="dot">.</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegació principal">
+        <a href="#formula" data-i18n="nav_formula">Fórmula</a>
+        <a href="#comparativa" data-i18n="nav_compare">Comparativa</a>
+        <a href="#historia" data-i18n="nav_story">Història</a>
+        <a href="#lot01" data-i18n="nav_lot">Lot 01</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="ca" aria-pressed="true">CA</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#reserva" class="btn btn-sm btn-header" data-i18n="nav_cta">Reservar Lot 01</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Obrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <a href="#formula" data-i18n="nav_formula">Fórmula</a>
+      <a href="#comparativa" data-i18n="nav_compare">Comparativa</a>
+      <a href="#historia" data-i18n="nav_story">Història</a>
+      <a href="#lot01" data-i18n="nav_lot">Lot 01</a>
+      <a href="#reserva" class="mobile-nav-cta" data-i18n="nav_cta">Reservar Lot 01</a>
+    </div>
+  </header>
+
+  <main id="inici">
+
+    <!-- 00 · Full-Bleed Rural Cycling Video Hero -->
+    <section class="hero" aria-label="Introducció">
+      <div class="hero-media">
+        <video
+          id="hero-video"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="assets/img/hero-poster.jpg"
+        >
+          <source src="assets/video/rural-cycling.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top-meta mono">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero_meta">SANTA COLOMA DE QUERALT, CATALUNYA · VENDA DIRECTA · LOT 01 / 50 KG</span>
+        </div>
+
+        <div class="hero-center">
+          <h1 class="hero-wordmark">net<span class="dot">.</span></h1>
+          <p class="hero-tagline serif-italic" data-i18n="hero_tagline">Energia sostenible.</p>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Gel energètic minimalista distribuït directament en ampolles reutilitzables d'1 litre.
+            Quatre ingredients reals —aigua, sucre, suc de llima i sal—, zero sobres d'un sol ús
+            i un preu radicalment honest.
+          </p>
+          <div class="hero-actions">
+            <a href="#reserva" class="btn btn-light" data-i18n="hero_cta_primary">Reservar Lot 01 — 15 €</a>
+            <a href="#formula" class="btn btn-ghost-light" data-i18n="hero_cta_secondary">Veure la fórmula</a>
+          </div>
+        </div>
+
+        <div class="hero-footer">
+          <div class="hero-specs mono">
+            <span data-i18n="hero_spec_1">4 INGREDIENTS</span>
+            <span class="sep">·</span>
+            <span data-i18n="hero_spec_2">1.000 ML / ~20 DOSIS</span>
+            <span class="sep">·</span>
+            <span data-i18n="hero_spec_3">~0,75 € PER DOSI</span>
+          </div>
+
+          <button type="button" class="video-toggle mono" id="video-toggle" aria-label="Pausar el vídeo de fons">
+            <span class="video-toggle-icon" aria-hidden="true">II</span>
+            <span data-i18n="video_pause" id="video-toggle-label">Pausa</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · Philosophy & Four Pillars -->
+    <section class="section section-manifesto" id="filosofia">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">01</span>
+          <span class="section-label mono" data-i18n="sec1_label">FILOSOFIA I IDENTITAT</span>
+        </div>
+
+        <div class="manifesto-grid reveal">
+          <div class="manifesto-quote-col">
+            <blockquote class="manifesto-quote serif-italic" data-i18n="sec1_quote">
+              «La forma més alta de luxe en l'esport és la claredat.»
+            </blockquote>
+          </div>
+          <div class="manifesto-copy-col">
+            <p class="body-lg" data-i18n="sec1_p1">
+              La nutrició esportiva s'ha tornat sorollosa, artificiosa i plena de residus.
+              <strong>net.</strong> respira la disciplina estètica del ciclisme contemporani i dels
+              torradors de cafè d'especialitat —on cada detall i cada envàs està pensat amb ofici—,
+              però manté un preu assequible perquè rebutgem cobrar a l'esportista tot allò que és prescindible.
+            </p>
+            <p class="body-muted" data-i18n="sec1_p2">
+              En català, <em>net</em> vol dir pur, sense impureses ni artificis; en el llenguatge econòmic
+              i tècnic, allò que queda quan s'elimina tot el sobrant.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar">
+            <span class="pillar-num mono">01</span>
+            <h3 class="pillar-title" data-i18n="pillar1_t">Pur</h3>
+            <p class="pillar-desc" data-i18n="pillar1_d">
+              Només quatre ingredients reconeixibles: aigua, sucre, suc de llima i sal.
+              Sense conservants, sense aromes artificials ni barreges opaques.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar-num mono">02</span>
+            <h3 class="pillar-title" data-i18n="pillar2_t">Assequible</h3>
+            <p class="pillar-desc" data-i18n="pillar2_d">
+              La simplicitat de la fórmula i la venda directa eliminen intermediaris i sobrecostos
+              d'envasat individual, amb un preu per dosi molt inferior al mercat.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar-num mono">03</span>
+            <h3 class="pillar-title" data-i18n="pillar3_t">Reutilitzable</h3>
+            <p class="pillar-desc" data-i18n="pillar3_d">
+              Venut exclusivament en ampolles reutilitzables d'1 litre pensades per omplir
+              flascons tous. Zero sobres de plàstic d'un sol ús, mai.
+            </p>
+          </article>
+
+          <article class="pillar">
+            <span class="pillar-num mono">04</span>
+            <h3 class="pillar-title" data-i18n="pillar4_t">Català</h3>
+            <p class="pillar-desc" data-i18n="pillar4_d">
+              Nascut a Santa Coloma de Queralt i inspirat en la Catalunya interior —pedra seca,
+              oliveres, xiprers i carreteres tranquil·les— amb ofici honest i exigent.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Product, Label Specimen & 4 Ingredients -->
+    <section class="section section-formula" id="formula">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">02</span>
+          <span class="section-label mono" data-i18n="sec2_label">FÓRMULA I SISTEMA DE PRODUCTE</span>
+        </div>
+
+        <div class="formula-split">
+          <!-- Left: Studio Photograph -->
+          <figure class="product-figure reveal">
+            <div class="product-frame">
+              <img
+                src="assets/img/net-product.jpg"
+                alt="Ampolla reutilitzable d'1 litre net. i flascó tou de 250 ml sobre pedra calcària al costat de mitja llima i una tassa de cafè"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="figure-caption mono" data-i18n="sec2_caption">
+              FIG. 01 · AMPOLLA REUTILITZABLE D'1 L + FLASCÓ TOU DE 250 ML · EL RITUAL DEL MATÍ
+            </figcaption>
+          </figure>
+
+          <!-- Right: Authentic Label + 4 Ingredients -->
+          <div class="formula-details reveal">
+            <h2 class="section-title" data-i18n="sec2_title">Aigua. Sucre. Llima. Sal.</h2>
+            <p class="section-subtitle serif-italic" data-i18n="sec2_subtitle">
+              Res més a amagar. Si ho pots llegir en dos segons, el teu estómac ho agrairà a la quarta hora.
+            </p>
+
+            <!-- Bottle Label Specimen -->
+            <div class="label-specimen" aria-label="Etiqueta del producte net.">
+              <div class="label-top">
+                <span class="label-mark">net<span class="dot">.</span></span>
+                <span class="label-lot mono">LOT 01 / 50 KG</span>
+              </div>
+              <div class="label-meta mono" data-i18n="label_line1">
+                GEL ENERGÈTIC · AMPOLLA REUTILITZABLE · 1.000 ML
+              </div>
+              <hr class="label-rule" />
+              <div class="label-ingredients mono" data-i18n="label_line2">
+                INGREDIENTS: AIGUA, SUCRE, SUC DE LLIMA, SAL.
+              </div>
+              <div class="label-origin mono" data-i18n="label_line3">
+                SANTA COLOMA DE QUERALT, CATALUNYA · ~18–20 DOSIS
+              </div>
+              <hr class="label-rule" />
+              <div class="label-foot mono" data-i18n="label_line4">
+                ENERGIA SOSTENIBLE. · ZERO SOBRES D'UN SOL ÚS
+              </div>
+            </div>
+
+            <!-- 4 Ingredients Table -->
+            <div class="ingredients-list">
+              <div class="ingredient-row">
+                <div class="ingredient-id mono">01</div>
+                <div class="ingredient-name" data-i18n="ing1_n">Aigua</div>
+                <div class="ingredient-role" data-i18n="ing1_r">
+                  Textura fluida i fàcil d'empassar que accelera el buidatge gàstric sense necessitat de beure grans glops immediats.
+                </div>
+              </div>
+              <div class="ingredient-row">
+                <div class="ingredient-id mono">02</div>
+                <div class="ingredient-name" data-i18n="ing2_n">Sucre</div>
+                <div class="ingredient-role" data-i18n="ing2_r">
+                  Proporció natural de glucosa i fructosa per a una absorció eficient i sostinguda dels hidrats de carboni.
+                </div>
+              </div>
+              <div class="ingredient-row">
+                <div class="ingredient-id mono">03</div>
+                <div class="ingredient-name" data-i18n="ing3_n">Suc de llima</div>
+                <div class="ingredient-role" data-i18n="ing3_r">
+                  Acidesa cítrica fresca que talla la dolçor a les hores finals d'entrenament i aporta gust natural real.
+                </div>
+              </div>
+              <div class="ingredient-row">
+                <div class="ingredient-id mono">04</div>
+                <div class="ingredient-name" data-i18n="ing4_n">Sal</div>
+                <div class="ingredient-role" data-i18n="ing4_r">
+                  Reposició essencial de sodi per mantenir la hidratació, la funció muscular i l'equilibri electrolític.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Els altres vs. net. + Interactive Ride Impact Calculator -->
+    <section class="section section-compare" id="comparativa">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">03</span>
+          <span class="section-label mono" data-i18n="sec3_label">ELS ALTRES VS. NET.</span>
+        </div>
+
+        <div class="compare-intro reveal">
+          <h2 class="section-title" data-i18n="sec3_title">La diferència no és estètica. És estructural.</h2>
+          <p class="body-muted" data-i18n="sec3_lead">
+            Eliminant l'envàs individual i la química innecessària, millorem alhora la salut digestiva,
+            l'impacte ambiental i la butxaca de l'esportista.
+          </p>
+        </div>
+
+        <div class="compare-board reveal">
+          <!-- Left: Els altres -->
+          <div class="compare-col compare-others">
+            <div class="compare-head">
+              <span class="compare-heading" data-i18n="cmp_others">Els altres</span>
+              <span class="mono compare-tag" data-i18n="cmp_others_tag">CONVENCIONAL</span>
+            </div>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6M10 3v5.4L5.5 18.2A2 2 0 0 0 7.3 21h9.4a2 2 0 0 0 1.8-2.8L14 8.4V3"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_o1_t">15+ ingredients artificials</strong>
+                  <span data-i18n="cmp_o1_d">Conservants, gomes i aromes</span>
+                </div>
+              </li>
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_o2_t">2,50 € – 3,50 € per gel</strong>
+                  <span data-i18n="cmp_o2_d">Sobrecost d'envàs i intermediaris</span>
+                </div>
+              </li>
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="3" width="12" height="18" rx="1"/><path d="M6 8h12M3 21L21 3"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_o3_t">Sobres de plàstic d'un sol ús</strong>
+                  <span data-i18n="cmp_o3_d">Butxaques enganxoses i residus</span>
+                </div>
+              </li>
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1zM16 9a5 5 0 0 1 0 6M19 6a9 9 0 0 1 0 12"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_o4_t">Màrqueting agressiu</strong>
+                  <span data-i18n="cmp_o4_d">Promeses exagerades i soroll visual</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right: net. -->
+          <div class="compare-col compare-net">
+            <div class="compare-head">
+              <span class="compare-heading">net<span class="dot">.</span></span>
+              <span class="mono compare-tag" data-i18n="cmp_net_tag">VENDA DIRECTA</span>
+            </div>
+            <ul class="compare-list">
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3s6 6.8 6 11a6 6 0 0 1-12 0c0-4.2 6-11 6-11z"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_n1_t">4 ingredients reals</strong>
+                  <span data-i18n="cmp_n1_d">Aigua, sucre, suc de llima i sal</span>
+                </div>
+              </li>
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M9 13l3 3 3-3"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_n2_t">Menys d'1 € per dosi</strong>
+                  <span data-i18n="cmp_n2_d">~0,75 € / dosi en venda directa (15 € / 1 L)</span>
+                </div>
+              </li>
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6M10 3v3l-2 2v11a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V8l-2-2V3"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_n3_t">Ampolla reutilitzable d'1 L</strong>
+                  <span data-i18n="cmp_n3_d">Recàrrega de flascó tou, zero sobres</span>
+                </div>
+              </li>
+              <li>
+                <span class="compare-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M13 9l3 3-3 3"/></svg>
+                </span>
+                <div>
+                  <strong data-i18n="cmp_n4_t">Energia sostenible</strong>
+                  <span data-i18n="cmp_n4_d">Simplicitat, salut digestiva i ofici</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Minimalist Interactive Annual Calculator -->
+        <div class="calculator-card reveal">
+          <div class="calc-left">
+            <span class="mono calc-kicker" data-i18n="calc_kicker">CÀLCUL ANUAL · TRANSPARÈNCIA DE COST I RESIDU</span>
+            <h3 class="calc-title" data-i18n="calc_title">Quants gels consumeixes en una setmana habitual?</h3>
+            <div class="calc-control">
+              <label for="gels-slider" class="mono">
+                <span data-i18n="calc_label">DOSIS PER SETMANA:</span>
+                <strong id="gels-value">4</strong>
+              </label>
+              <input type="range" id="gels-slider" min="1" max="20" value="4" step="1" />
+              <div class="slider-ticks mono">
+                <span>1</span>
+                <span>5</span>
+                <span>10</span>
+                <span>15</span>
+                <span>20</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-metrics">
+            <div class="calc-metric">
+              <span class="mono calc-metric-label" data-i18n="calc_m1">SOBRES EVITATS / ANY</span>
+              <span class="calc-metric-val" id="calc-sachets">208</span>
+              <span class="calc-metric-sub" data-i18n="calc_m1_sub">embolcalls d'un sol ús</span>
+            </div>
+            <div class="calc-metric">
+              <span class="mono calc-metric-label" data-i18n="calc_m2">COST ANUAL AMB NET.</span>
+              <span class="calc-metric-val" id="calc-net-cost">156 €</span>
+              <span class="calc-metric-sub" id="calc-bottles">~11 ampolles d'1 L</span>
+            </div>
+            <div class="calc-metric calc-metric-highlight">
+              <span class="mono calc-metric-label" data-i18n="calc_m3">ESTALVI ESTIMAT / ANY</span>
+              <span class="calc-metric-val" id="calc-savings">468 €</span>
+              <span class="calc-metric-sub" data-i18n="calc_m3_sub">respecte a 3,00 € / gel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Story: Els Joseps & Santa Coloma de Queralt -->
+    <section class="section section-story" id="historia">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">04</span>
+          <span class="section-label mono" data-i18n="sec4_label">LA NOSTRA HISTÒRIA · ELS JOSEPS</span>
+        </div>
+
+        <figure class="story-hero-figure reveal">
+          <img
+            src="assets/img/net-catalunya.jpg"
+            alt="Dos ciclistes pedalant per una carretera secundària tranquil·la entre murs de pedra seca, oliveres i xiprers a la Catalunya interior"
+            loading="lazy"
+          />
+          <figcaption class="figure-caption mono" data-i18n="sec4_caption">
+            CARRETERES SECUNDÀRIES DE LA CONCA DE BARBERÀ · SANTA COLOMA DE QUERALT, CATALUNYA
+          </figcaption>
+        </figure>
+
+        <div class="story-grid reveal">
+          <div class="story-heading-col">
+            <h2 class="section-title" data-i18n="sec4_title">Nascut entre massa hores de bicicleta i una pregunta òbvia.</h2>
+            <p class="story-byline mono" data-i18n="sec4_byline">EN JOSEP (PEP) I EN JOSEPH (JOE) · SANTA COLOMA DE QUERALT</p>
+          </div>
+
+          <div class="story-text-col">
+            <p data-i18n="sec4_p1">
+              <strong>net.</strong> va néixer d'una conversa repetida durant massa hores de bicicleta i muntanya
+              entre dos amics de Santa Coloma de Queralt —en Josep (Pep) i en Joseph (Joe), «els Joseps»— que
+              compartien nom i una mateixa frustració. Tots dos estimaven les tirades llargues pels camins i
+              carreteres secundàries de casa seva, però tots dos estaven cansats del mateix ritual: butxaques
+              enganxoses plenes d'embolcalls de plàstic, llistes d'ingredients impossibles de pronunciar i
+              factures absurdes per un combustible que havia de ser senzill.
+            </p>
+            <blockquote class="story-pull serif-italic" data-i18n="sec4_quote">
+              «Per què estem pagant tres euros per un sobre d'un sol ús ple d'additius quan el nostre cos
+              només necessita carbohidrats, aigua, un punt d'acidesa i sal?»
+            </blockquote>
+            <p data-i18n="sec4_p2">
+              Van començar a provar receptes a la cuina de casa. Quatre ingredients. Una ampolla reutilitzable.
+              Un flascó tou al mallot. El resultat va ser immediat: millor digestió a la quarta hora, cap
+              residu a la motxilla i un cost molt inferior al de qualsevol gel comercial.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Launch Plan: Lot 01 (50 kg) & Reservation -->
+    <section class="section section-lot" id="lot01">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index mono">05</span>
+          <span class="section-label mono" data-i18n="sec5_label">PLA DE LLANÇAMENT · PRIMER LOT DE 50 KG</span>
+        </div>
+
+        <div class="lot-intro reveal">
+          <div>
+            <h2 class="section-title" data-i18n="sec5_title">Lot 01: 40 ampolles numerades a mà.</h2>
+            <p class="body-muted" data-i18n="sec5_lead">
+              Comencem en petit, amb rigor i sense presses. Un primer lot estrictament limitat de 50 kg
+              elaborat en obrador autoritzat, envasat íntegrament en ampolles reutilitzables d'1 litre
+              numerades de la 01/40 a la 40/40.
+            </p>
+          </div>
+          <div class="lot-badge mono">
+            <div class="lot-badge-row">
+              <span data-i18n="lot_b1">VOLUM DEL LOT</span>
+              <strong>50 KG / ~40 AMPOLLES</strong>
+            </div>
+            <div class="lot-badge-row">
+              <span data-i18n="lot_b2">PREU DIRECTE (IVA INCLÒS)</span>
+              <strong>15,00 € / 1 L</strong>
+            </div>
+            <div class="lot-badge-row">
+              <span data-i18n="lot_b3">COST PER DOSI</span>
+              <strong>~0,75 € – 0,83 €</strong>
+            </div>
+            <div class="lot-badge-row">
+              <span data-i18n="lot_b4">ENVIAMENT</span>
+              <strong data-i18n="lot_b4_v">24–48 H · CAIXA SENSE PLÀSTIC</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Phases -->
+        <div class="phases-grid reveal">
+          <div class="phase-card">
+            <div class="phase-meta mono">
+              <span data-i18n="ph1_tag">FASE 01</span>
+              <span data-i18n="ph1_time">SETMANES 1–2</span>
+            </div>
+            <h3 data-i18n="ph1_t">Producció i numeració</h3>
+            <p data-i18n="ph1_d">
+              Elaboració dels 50 kg en obrador autoritzat, envasat en ~40 ampolles d'1 L numerades a mà
+              (01/40 a 40/40), validació d'etiquetatge sanitari i caixes de cartró sense plàstic.
+            </p>
+          </div>
+
+          <div class="phase-card">
+            <div class="phase-meta mono">
+              <span data-i18n="ph2_tag">FASE 02</span>
+              <span data-i18n="ph2_time">SETMANA 3</span>
+            </div>
+            <h3 data-i18n="ph2_t">Comunitat propera</h3>
+            <p data-i18n="ph2_d">
+              Lliurament de 8–10 ampolles a ciclistes, corredors de muntanya i grups esportius de
+              Santa Coloma de Queralt, la Conca de Barberà i Catalunya a canvi de retorn honest.
+            </p>
+          </div>
+
+          <div class="phase-card is-current">
+            <div class="phase-meta mono">
+              <span data-i18n="ph3_tag">FASE 03</span>
+              <span data-i18n="ph3_time">SETMANES 4–6</span>
+            </div>
+            <h3 data-i18n="ph3_t">Venda directa</h3>
+            <p data-i18n="ph3_d">
+              Assignació directa de les ~30 ampolles restants amb enviament en 24–48 h i obertura de
+              llista d'espera per al Lot 02 (200 kg).
+            </p>
+          </div>
+        </div>
+
+        <!-- Direct Reservation / Waitlist Box -->
+        <div class="reserve-box reveal" id="reserva">
+          <div class="reserve-copy">
+            <span class="mono reserve-kicker" data-i18n="res_kicker">OMPLE. SURT. REPETEIX.</span>
+            <h3 class="reserve-title" data-i18n="res_title">Reserva una ampolla del Lot 01.</h3>
+            <p class="reserve-desc" data-i18n="res_desc">
+              Deixa el teu correu per rebre avís directe quan s'obri l'assignació de les 30 ampolles de venda
+              pública del Lot 01 o per sumar-te a la llista del Lot 02. Sense correu brossa ni promeses exagerades.
+            </p>
+
+            <div class="ritual-steps mono">
+              <span data-i18n="ritual_1">01 · OMPLE EL FLASCÓ TOU</span>
+              <span data-i18n="ritual_2">02 · SURT A LA CARRETERA</span>
+              <span data-i18n="ritual_3">03 · REUTILITZA L'ENVÀS</span>
+            </div>
+          </div>
+
+          <form class="reserve-form" id="reserve-form" novalidate>
+            <div class="form-group">
+              <label for="res-name" class="mono" data-i18n="form_name_l">NOM</label>
+              <input type="text" id="res-name" name="name" required placeholder="Pep / Maria" autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="res-email" class="mono" data-i18n="form_email_l">CORREU ELECTRÒNIC</label>
+              <input type="email" id="res-email" name="email" required placeholder="nom@domini.cat" autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="res-format" class="mono" data-i18n="form_format_l">FORMAT PREFERIT</label>
+              <select id="res-format" name="format">
+                <option value="ampolla" data-i18n="form_opt1">Ampolla reutilitzable d'1 L — 15,00 €</option>
+                <option value="pack" data-i18n="form_opt2">Paquet d'inici (Ampolla 1 L + Flascó tou 250 ml)</option>
+                <option value="subscripcio" data-i18n="form_opt3">Enviament periòdic (clients recurrents)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-dark btn-full" data-i18n="form_submit">
+              Sol·licitar accés al Lot 01
+            </button>
+
+            <p class="form-note mono" id="form-feedback" role="status" aria-live="polite" data-i18n="form_note">
+              SENSE COMPROMÍS DE COMPRA · PAGAMENT NOMÉS EN CONFIRMAR DISPONIBILITAT
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Quiet Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inici" class="brand-mark">net<span class="dot">.</span></a>
+        <p class="serif-italic footer-tagline" data-i18n="hero_tagline">Energia sostenible.</p>
+        <p class="mono footer-coords">41°31'N 1°23'E · SANTA COLOMA DE QUERALT, CATALUNYA</p>
+      </div>
+
+      <div class="footer-links mono">
+        <a href="#filosofia" data-i18n="nav_phil">Filosofia</a>
+        <a href="#formula" data-i18n="nav_formula">Fórmula</a>
+        <a href="#comparativa" data-i18n="nav_compare">Comparativa</a>
+        <a href="#historia" data-i18n="nav_story">Història</a>
+        <a href="#lot01" data-i18n="nav_lot">Lot 01</a>
+      </div>
+
+      <div class="footer-meta mono">
+        <p data-i18n="footer_copy">© 2026 net. · Els Joseps · Santa Coloma de Queralt</p>
+        <p class="footer-credit">
+          <span data-i18n="footer_video_credit">Vídeo rural:</span>
+          <a href="https://commons.wikimedia.org/wiki/File:The_Most_Beautiful_Drone_Footage_From_Our_Cross_Country_Bicycle_Tour.webm" target="_blank" rel="noopener noreferrer">
+            Ryan Van Duzer (Wikimedia Commons, CC BY 3.0)
+          </a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
