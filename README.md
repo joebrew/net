@@ -1,12 +1,12 @@
-# net. | Energia sostenible.
+# net★ | Energia sostenible.
 
-Static website for **net.**, a four-ingredient endurance energy gel born in Santa Coloma de Queralt, Catalonia. One reusable bottle holds 620 g of carbs (28 gels at 22 g each) for 15 EUR (0.54 EUR per gel), with zero single-use sachets. Ready for **GitHub Pages** with zero build step.
+Static website for **net**, a four-ingredient endurance energy gel born in Santa Coloma de Queralt, Catalonia. Zero preservatives, zero waste. One reusable bottle holds 620 g of carbs (28 gels at 22 g each) for 15 EUR (0.54 EUR per gel). Launching in early 2027 with an early-access waitlist and gift discount. Ready for **GitHub Pages** with zero build step.
 
 ## Structure
 
 - `index.html`: Editorial landing page (Catalan default with `CA / EN` toggle)
 - `styles.css`: Brand design system (`#1A1B18` Tinta, `#233329` Xiprer, `#F5F2EB` Calcària, `#6D822B` Llima, `#64635C` Pedra)
-- `app.js`: Video playback control, annual cost-per-gel and waste calculator (620 g carbs = 28 gels), and `CA / EN` localization
+- `app.js`: Video playback control, annual cost-per-gel and waste calculator (620 g carbs = 28 gels), early 2027 waitlist form (with optional Formspree `FORM_ENDPOINT`), and `CA / EN` localization
 - `assets/video/rural-cycling.mp4`: Optimized 720p H.264 `faststart` rural cycling background video (CC BY 3.0)
 - `assets/img/`: Product studio photograph, single-use gel waste comparison photograph, interior Catalonia road photograph, video poster frame, and SVG favicon
 - `.nojekyll` & `.github/workflows/pages.yml`: Automatic GitHub Pages publishing

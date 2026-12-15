@@ -131,14 +131,55 @@ button, input, select {
 }
 
 .brand-mark {
+  display: inline-flex;
+  align-items: baseline;
   font-size: 1.55rem;
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1;
 }
 
-.site-header:not(.is-scrolled):not(.is-menu-open) .brand-mark .dot {
-  color: var(--llima-bright);
+.brand-star {
+  width: 0.48em;
+  height: 0.48em;
+  margin-left: 0.06em;
+  fill: var(--llima);
+  flex-shrink: 0;
+  transform: translateY(-0.02em);
+}
+
+.site-header:not(.is-scrolled):not(.is-menu-open) .brand-star,
+.hero-wordmark .brand-star,
+.col-net .brand-star,
+.waitlist-kicker .meta-star {
+  fill: var(--llima-bright);
+}
+
+.brand-star-hero {
+  width: 0.3em;
+  height: 0.3em;
+  margin-left: 0.05em;
+  transform: translateY(-0.04em);
+}
+
+.brand-star-label {
+  width: 0.44em;
+  height: 0.44em;
+}
+
+.brand-star-table {
+  width: 0.55em;
+  height: 0.55em;
+  margin-left: 0.08em;
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+.meta-star {
+  width: 0.95em;
+  height: 0.95em;
+  fill: var(--llima-bright);
+  flex-shrink: 0;
 }
 
 .site-nav {
@@ -240,13 +281,15 @@ button, input, select {
 }
 
 .btn-header {
-  background: rgba(245, 242, 235, 0.14);
-  border-color: rgba(245, 242, 235, 0.36);
+  background: var(--llima);
+  border-color: var(--llima);
   color: var(--calcaria);
+  font-weight: 600;
 }
 
 .btn-header:hover {
-  background: var(--calcaria);
+  background: var(--llima-bright);
+  border-color: var(--llima-bright);
   color: var(--tinta);
 }
 
@@ -260,6 +303,29 @@ button, input, select {
 .site-header.is-scrolled .btn-header:hover {
   background: var(--tinta);
   border-color: var(--tinta);
+}
+
+.btn-cta-xl {
+  padding: 1.15rem 2.35rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  background: var(--calcaria);
+  color: var(--tinta);
+  border: 2px solid var(--calcaria);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.btn-cta-xl:hover {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.btn-submit-lg {
+  padding: 1.05rem 1.75rem;
+  font-size: 0.96rem;
+  font-weight: 600;
 }
 
 .btn-light {
@@ -421,37 +487,53 @@ button, input, select {
 
 .hero-wordmark {
   margin: 0;
-  font-size: clamp(4.25rem, 11vw, 7.5rem);
+  display: inline-flex;
+  align-items: baseline;
+  font-size: clamp(4.25rem, 11vw, 7.25rem);
   font-weight: 700;
   letter-spacing: -0.055em;
   line-height: 0.92;
   color: var(--calcaria);
 }
 
-.hero-wordmark .dot {
-  color: var(--llima-bright);
-}
-
 .hero-tagline {
-  margin: 0.85rem 0 0;
-  font-size: clamp(1.75rem, 3.6vw, 2.7rem);
+  margin: 0.75rem 0 0;
+  font-size: clamp(1.65rem, 3.2vw, 2.45rem);
   line-height: 1.15;
   color: var(--calcaria);
 }
 
+.hero-manifesto-line {
+  margin: 1.15rem 0 0;
+  font-size: clamp(1.06rem, 1.55vw, 1.24rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  color: #FFFFFF;
+}
+
 .hero-lead {
-  margin: 1.4rem 0 0;
-  max-width: 34rem;
-  font-size: clamp(0.98rem, 1.35vw, 1.08rem);
-  line-height: 1.65;
+  margin: 0.7rem 0 0;
+  max-width: 36rem;
+  font-size: clamp(0.95rem, 1.25vw, 1.04rem);
+  line-height: 1.62;
   color: rgba(245, 242, 235, 0.88);
 }
 
-.hero-actions {
-  margin-top: 2.1rem;
+.hero-cta-block {
+  margin-top: 1.85rem;
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.hero-cta-note {
+  margin: 0;
+  max-width: 34rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: rgba(245, 242, 235, 0.82);
 }
 
 .hero-footer {
@@ -676,6 +758,8 @@ button, input, select {
 }
 
 .label-mark {
+  display: inline-flex;
+  align-items: baseline;
   font-size: 1.75rem;
   font-weight: 700;
   letter-spacing: -0.045em;
@@ -739,7 +823,118 @@ button, input, select {
 }
 
 /* ==========================================================================
-   03 · Them vs. Us (Photo Comparison, Cost per Gel Table & Calculator)
+   03 · 1:1 Glucose:Fructose Ratio Section
+   ========================================================================== */
+.section-ratio {
+  background: var(--calcaria);
+}
+
+.ratio-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.ratio-p {
+  margin-top: 1.25rem;
+}
+
+.croissant-callout {
+  margin-top: 1.75rem;
+  padding: 1.35rem 1.5rem;
+  background: var(--calcaria-pure);
+  border-left: 3px solid var(--llima);
+  border-top: 1px solid var(--rule);
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.callout-kicker {
+  display: block;
+  color: var(--llima);
+  margin-bottom: 0.5rem;
+}
+
+.croissant-callout p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--tinta);
+}
+
+.ratio-card {
+  background: var(--xiprer);
+  color: var(--calcaria);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border: 1px solid var(--tinta);
+}
+
+.ratio-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  color: rgba(245, 242, 235, 0.78);
+  padding-bottom: 1rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.ratio-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.ratio-seg {
+  padding: 1.35rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  border-radius: var(--radius-sm);
+}
+
+.ratio-seg-glu {
+  background: var(--calcaria);
+  color: var(--tinta);
+}
+
+.ratio-seg-fru {
+  background: var(--llima);
+  color: var(--calcaria);
+}
+
+.ratio-pct {
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.ratio-notes {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ratio-note-tag {
+  display: inline-block;
+  color: var(--llima-bright);
+  margin-bottom: 0.25rem;
+}
+
+.ratio-note-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: rgba(245, 242, 235, 0.84);
+}
+
+/* ==========================================================================
+   04 · Them vs. Us (Photo Comparison, Cost per Gel Table & Calculator)
    ========================================================================== */
 .compare-intro {
   max-width: 44rem;
@@ -1126,6 +1321,107 @@ input[type='range']::-moz-range-thumb {
 }
 
 /* ==========================================================================
+   06 · Early 2027 Waitlist & Gift Discount
+   ========================================================================== */
+.section-waitlist {
+  background: var(--calcaria);
+}
+
+.waitlist-box {
+  padding: clamp(2rem, 4.5vw, 3.75rem);
+  background: var(--xiprer);
+  color: var(--calcaria);
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+
+.waitlist-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--llima-bright);
+  margin-bottom: 0.9rem;
+}
+
+.waitlist-title {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.16;
+}
+
+.waitlist-desc {
+  margin: 1.15rem 0 0;
+  color: rgba(245, 242, 235, 0.84);
+  font-size: 0.97rem;
+  line-height: 1.68;
+}
+
+.waitlist-perks {
+  list-style: none;
+  margin: 1.85rem 0 0;
+  padding: 1.35rem 0 0;
+  border-top: 1px solid var(--rule-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  color: rgba(245, 242, 235, 0.85);
+}
+
+.waitlist-form {
+  background: var(--calcaria);
+  color: var(--tinta);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border-radius: var(--radius-sm);
+}
+
+.form-group {
+  margin-bottom: 1.15rem;
+}
+
+.form-group label {
+  display: block;
+  color: var(--pedra);
+  margin-bottom: 0.45rem;
+  font-size: 0.7rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.85rem 0.95rem;
+  background: var(--calcaria-pure);
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.96rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--xiprer);
+}
+
+.form-note {
+  margin: 1rem 0 0;
+  color: var(--pedra);
+  font-size: 0.67rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.form-note.is-success {
+  color: var(--xiprer);
+  font-weight: 500;
+}
+
+.form-note.is-error {
+  color: #8A2C20;
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 .site-footer {
@@ -1231,7 +1527,9 @@ input[type='range']::-moz-range-thumb {
     padding-left: 0;
   }
   .formula-split,
-  .calculator-card {
+  .ratio-grid,
+  .calculator-card,
+  .waitlist-box {
     grid-template-columns: 1fr;
   }
   .product-figure {
@@ -1297,11 +1595,11 @@ input[type='range']::-moz-range-thumb {
     border-right: 0;
     padding: 1.5rem 0;
   }
-  .hero-actions {
-    flex-direction: column;
+  .hero-cta-block {
     width: 100%;
   }
-  .hero-actions .btn {
+  .btn-cta-xl {
     width: 100%;
+    padding: 1.05rem 1.35rem;
   }
 }
