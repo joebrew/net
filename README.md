@@ -2,7 +2,7 @@
 
 Static website for **net**, a four-ingredient endurance energy gel born in Santa Coloma de Queralt, Catalonia, for cyclists, runners, trail runners, and triathletes. Zero preservatives, zero waste. Only 0.99 EUR per 100 g of carbs (0.22 EUR per 22 g gel; 6.14 EUR per 620 g reusable bottle / 28 gels). Launching in early 2027 with an early-access waitlist and gift discount.
 
-Live URL (once published): `https://joebrew.github.io/net/`
+Live URL: `https://netenergia.net/` (GitHub Pages for `joebrew/net`)
 
 ## Structure
 
