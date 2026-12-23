@@ -1328,37 +1328,59 @@ input[type='range']::-moz-range-thumb {
   color: rgba(245, 242, 235, 0.85);
 }
 
-.waitlist-form {
+.waitlist-card {
   background: var(--calcaria);
   color: var(--tinta);
   padding: clamp(1.5rem, 3vw, 2.25rem);
   border-radius: var(--radius-sm);
 }
 
-.form-group {
-  margin-bottom: 1.15rem;
-}
-
-.form-group label {
+.waitlist-card-kicker {
   display: block;
+  color: var(--llima);
+  margin-bottom: 0.55rem;
+}
+
+.waitlist-card-title {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.waitlist-card-desc {
+  margin: 0.7rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
   color: var(--pedra);
-  margin-bottom: 0.45rem;
-  font-size: 0.7rem;
 }
 
-.form-group input {
-  width: 100%;
-  padding: 0.85rem 0.95rem;
-  background: var(--calcaria-pure);
-  border: 1px solid var(--rule-strong);
-  border-radius: var(--radius-sm);
-  font-size: 0.96rem;
-  transition: border-color 0.2s ease;
+.waitlist-topics {
+  list-style: none;
+  margin: 1.25rem 0 1.5rem;
+  padding: 0;
+  border-top: 1px solid var(--rule);
 }
 
-.form-group input:focus {
-  outline: none;
-  border-color: var(--xiprer);
+.waitlist-topics li {
+  position: relative;
+  padding: 0.6rem 0 0.6rem 1.15rem;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--tinta);
+}
+
+.waitlist-topics li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--llima);
 }
 
 .form-note {
@@ -1367,15 +1389,6 @@ input[type='range']::-moz-range-thumb {
   font-size: 0.67rem;
   line-height: 1.55;
   text-align: center;
-}
-
-.form-note.is-success {
-  color: var(--xiprer);
-  font-weight: 500;
-}
-
-.form-note.is-error {
-  color: #8A2C20;
 }
 
 /* ==========================================================================

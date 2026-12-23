@@ -8,7 +8,7 @@ Live URL: `https://netenergia.net/` (GitHub Pages for `joebrew/net`)
 
 - `index.html`: Landing page (Catalan default with `CA / EN` toggle)
 - `styles.css`: Brand design system (`#1A1B18` Tinta, `#233329` Xiprer, `#F5F2EB` Calcària, `#6D822B` Llima, `#64635C` Pedra)
-- `app.js`: Video playback control, annual cost/waste calculator (0.99 EUR / 100 g carbs, 22 g/gel), early 2027 waitlist form (with optional Formspree `FORM_ENDPOINT`), and `CA / EN` localization
+- `app.js`: Video playback control, annual cost/waste calculator (0.99 EUR / 100 g carbs, 22 g/gel), and `CA / EN` localization (the early 2027 waitlist links to the Catalan Google Form)
 - `assets/video/rural-cycling.mp4`: Optimized 720p H.264 `faststart` rural cycling background video (CC BY 3.0)
 - `assets/img/`: Clean product studio photograph, empty crumpled multi-brand gel waste comparison photograph, interior Catalonia road photograph, video poster frame, and SVG favicon
 - `.nojekyll` & `.github/workflows/pages.yml`: Automatic GitHub Pages publishing

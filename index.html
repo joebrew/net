@@ -557,25 +557,36 @@
             </ul>
           </div>
 
-          <form class="waitlist-form" id="waitlist-form" novalidate>
-            <div class="form-group">
-              <label for="wl-name" class="mono" data-i18n="form_name_l">NOM</label>
-              <input type="text" id="wl-name" name="name" required placeholder="Pep / Maria" autocomplete="name" />
-            </div>
+          <div class="waitlist-card">
+            <span class="mono waitlist-card-kicker" data-i18n="wl_card_kicker">FORMULARI BREU · 1 MINUT</span>
+            <h3 class="waitlist-card-title" data-i18n="wl_card_title">
+              Reserva el teu lloc a la llista d'espera
+            </h3>
+            <p class="waitlist-card-desc" data-i18n="wl_card_desc">
+              El formulari s'obre a Google Forms (en català) i ens ajuda a conèixer els teus hàbits:
+            </p>
+            <ul class="waitlist-topics">
+              <li data-i18n="wl_q1">Correu electrònic i telèfon</li>
+              <li data-i18n="wl_q2">Despesa setmanal en nutrició durant l'activitat</li>
+              <li data-i18n="wl_q3">Productes preferits i grams/hora de carbohidrats</li>
+              <li data-i18n="wl_q4">Qualsevol comentari o suggeriment</li>
+            </ul>
 
-            <div class="form-group">
-              <label for="wl-email" class="mono" data-i18n="form_email_l">CORREU ELECTRÒNIC</label>
-              <input type="email" id="wl-email" name="email" required placeholder="nom@domini.cat" autocomplete="email" />
-            </div>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdd40KsfN_bnjZkEOBfx04zgloYbyHpIsAb4dH-X2ulSk1zjw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-dark btn-full btn-submit-lg"
+              id="waitlist-form-link"
+              data-i18n="form_submit"
+            >
+              Obrir el formulari de la llista d'espera ↗
+            </a>
 
-            <button type="submit" class="btn btn-dark btn-full btn-submit-lg" data-i18n="form_submit">
-              Apuntar-me a la llista d'espera
-            </button>
-
-            <p class="form-note mono" id="form-feedback" role="status" aria-live="polite" data-i18n="form_note">
+            <p class="form-note mono" data-i18n="form_note">
               LLISTA D'ESPERA PER AL 2027 · NOMÉS T'ESCRIUREM QUAN ESTIGUI DISPONIBLE
             </p>
-          </form>
+          </div>
         </div>
       </div>
     </section>

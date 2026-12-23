@@ -7,9 +7,6 @@
 (function () {
   'use strict';
 
-  // Optional: paste a Formspree / Basin endpoint to collect live waitlist signups on GitHub Pages.
-  const FORM_ENDPOINT = '';
-
   const CARBS_PER_GEL = 22;
   const CARBS_PER_BOTTLE = 620;
   const GELS_PER_BOTTLE = Math.floor(CARBS_PER_BOTTLE / CARBS_PER_GEL); // 28 gels
@@ -153,12 +150,15 @@
       wl_p2: '02 · DESCOMPTE DE REGAL A LA PRIMERA COMANDA',
       wl_p3: '03 · SENSE COMPROMÍS NI CORREU BROSSA',
 
-      form_name_l: 'NOM',
-      form_email_l: 'CORREU ELECTRÒNIC',
-      form_submit: "Apuntar-me a la llista d'espera",
+      wl_card_kicker: 'FORMULARI BREU · 1 MINUT',
+      wl_card_title: "Reserva el teu lloc a la llista d'espera",
+      wl_card_desc: "El formulari s'obre a Google Forms (en català) i ens ajuda a conèixer els teus hàbits:",
+      wl_q1: 'Correu electrònic i telèfon',
+      wl_q2: "Despesa setmanal en nutrició durant l'activitat",
+      wl_q3: 'Productes preferits i grams/hora de carbohidrats',
+      wl_q4: 'Qualsevol comentari o suggeriment',
+      form_submit: "Obrir el formulari de la llista d'espera ↗",
       form_note: "LLISTA D'ESPERA PER AL 2027 · NOMÉS T'ESCRIUREM QUAN ESTIGUI DISPONIBLE",
-      form_err: 'Introdueix un nom i una adreça de correu vàlida.',
-      form_ok: "INSCRIT A LA LLISTA D'ESPERA 2027. REBRÀS ACCÉS PRIORITARI I EL TEU DESCOMPTE DE REGAL.",
 
       footer_copy: '© 2026 net · Els Joseps · Santa Coloma de Queralt',
       footer_video_credit: 'Vídeo rural:'
@@ -299,12 +299,15 @@
       wl_p2: '02 · GIFT DISCOUNT ON YOUR FIRST ORDER',
       wl_p3: '03 · NO COMMITMENT AND NO SPAM',
 
-      form_name_l: 'NAME',
-      form_email_l: 'EMAIL ADDRESS',
-      form_submit: 'Join the 2027 Waitlist',
+      wl_card_kicker: 'QUICK FORM · 1 MINUTE',
+      wl_card_title: 'Reserve your spot on the waitlist',
+      wl_card_desc: 'The form opens in Google Forms (in Catalan) and asks about your fueling habits:',
+      wl_q1: 'Email and phone number',
+      wl_q2: 'Weekly spend on in-activity nutrition',
+      wl_q3: 'Preferred products and carbs per hour (g/h)',
+      wl_q4: 'Any comments or thoughts',
+      form_submit: 'Open the 2027 Waitlist Form ↗',
       form_note: 'EARLY 2027 WAITING LIST · WE WILL ONLY WRITE WHEN LAUNCH OPENS',
-      form_err: 'Please enter a valid name and email address.',
-      form_ok: 'YOU ARE ON THE 2027 WAITLIST. YOU WILL GET FIRST ACCESS AND YOUR GIFT DISCOUNT.',
 
       footer_copy: '© 2026 net · Els Joseps · Santa Coloma de Queralt',
       footer_video_credit: 'Rural cycling footage:'
@@ -474,45 +477,4 @@
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
-
-  /* ------------------------------------------------------------------------
-     6. Early 2027 Waitlist Form
-     ------------------------------------------------------------------------ */
-  const form = document.getElementById('waitlist-form');
-  const feedback = document.getElementById('form-feedback');
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const name = form.elements.name.value.trim();
-    const email = form.elements.email.value.trim();
-    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-
-    if (!name || !emailOk) {
-      feedback.textContent = translations[currentLang].form_err;
-      feedback.classList.remove('is-success');
-      feedback.classList.add('is-error');
-      return;
-    }
-
-    if (FORM_ENDPOINT) {
-      try {
-        await fetch(FORM_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ name, email, launch: 'Early 2027 Waitlist', lang: currentLang })
-        });
-      } catch (_) {}
-    }
-
-    try {
-      const existing = JSON.parse(localStorage.getItem('net_waitlist_2027') || '[]');
-      existing.push({ name, email, timestamp: new Date().toISOString() });
-      localStorage.setItem('net_waitlist_2027', JSON.stringify(existing));
-    } catch (_) {}
-
-    feedback.textContent = translations[currentLang].form_ok;
-    feedback.classList.remove('is-error');
-    feedback.classList.add('is-success');
-    form.reset();
-  });
 })();
